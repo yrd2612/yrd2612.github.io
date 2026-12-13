@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Raj Dwivedi — AI Engineer · 3D Vision & Generative AI</title>
+<meta name="description" content="AI Engineer building Gaussian Splatting, video-to-3D reconstruction, segmentation and agentic AI systems in production.">
+<meta property="og:title" content="Yash Raj Dwivedi — AI Engineer">
+<meta property="og:description" content="3D Gaussian Splatting (40.6 dB PSNR), video-to-3D, FLUX LoRA, agentic AI. Smart India Hackathon winner.">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+  :root{--bg:#0b0d12;--panel:#131722;--line:#232a3a;--text:#e7eaf0;--muted:#9aa3b5;--accent:#6ee7b7;--accent2:#60a5fa}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,13,18,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+  nav b{margin-right:auto}
+  nav a{color:var(--muted);font-size:14px}
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(36px,6vw,60px);line-height:1.1;margin:0 0 12px}
+  h2{font-size:28px;margin:0 0 8px}
+  h3{margin:0 0 4px;font-size:18px}
+  .sub{color:var(--muted);margin:0 0 28px;max-width:720px}
+  .tag{display:inline-block;color:var(--accent);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--line);color:var(--text);background:var(--panel);font-weight:600;font-size:14px;cursor:pointer}
+  .btn:hover{border-color:var(--accent);text-decoration:none}
+  .btn.primary{background:var(--accent);color:#06281c;border-color:var(--accent)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:44px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .stat b{display:block;font-size:26px;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+  .viewer{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .viewer iframe{width:100%;height:100%;border:0}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+  .chip{padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-size:13px;cursor:pointer}
+  .chip[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+  model-viewer{width:100%;height:360px;background:radial-gradient(circle at 50% 40%,#1d2433,#0b0d12);border-radius:10px;--poster-color:transparent}
+  .job{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+  .job:first-of-type{border-top:0}
+  .job .when{color:var(--muted);font-size:14px}
+  .job ul{margin:8px 0 0;padding-left:18px;color:#cfd5e1}
+  .job li{margin:4px 0}
+  .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .pill{font-size:12px;padding:3px 9px;border-radius:6px;background:#1b2130;color:var(--muted)}
+  strong{color:#fff}
+  footer{padding:40px 0;color:var(--muted);font-size:14px;text-align:center}
+  @media (max-width:640px){.job{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Yash Raj Dwivedi</b>
+  <a href="#splats">3D Splats</a>
+  <a href="#meshes">3D Meshes</a>
+  <a href="#copilot">Open Source</a>
+  <a href="#experience">Experience</a>
+  <a href="#more">Projects</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<header><section><div class="wrap">
+  <span class="tag">AI Engineer · 3D Vision · Generative AI</span>
+  <h1>I turn phone videos into<br>photorealistic 3D cars.</h1>
+  <p class="sub">AI Engineer at Spyne, shipping Gaussian Splatting, video-to-3D reconstruction, segmentation and diffusion pipelines that serve thousands of requests a day. Builder of agentic systems, and winner of Smart India Hackathon 2023.</p>
+  <div class="btns">
+    <a class="btn primary" href="#splats">See live 3D work ↓</a>
+    <a class="btn" href="assets/Yash_Raj_Dwivedi_Resume.pdf" download>Download résumé</a>
+    <a class="btn" href="mailto:yashrajdwivedi26@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/yash-dwivedi-111853196/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/RyuksCopilot/copilot" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>40.6 dB</b><span>PSNR on automotive 3D Gaussian Splatting (Beta Splatting)</span></div>
+    <div class="stat"><b>&lt; 1 s</b><span>End-to-end AI logo and text restoration</span></div>
+    <div class="stat"><b>1000s / day</b><span>Requests served by pipelines I own in production</span></div>
+    <div class="stat"><b>1st prize</b><span>Smart India Hackathon 2023</span></div>
+  </div>
+</div></section></header>
+
+<section id="splats"><div class="wrap">
+  <span class="tag">Proof of work · Gaussian Splatting</span>
+  <h2>Live 3D reconstructions from video</h2>
+  <p class="sub">These are real cars, reconstructed from a walk-around video with my Beta Splatting pipeline. Dents, badges and number plates are kept. <strong>Drag to orbit and scroll to zoom.</strong> Each sample loads on demand.</p>
+  <div class="chips" id="splatChips"></div>
+  <div class="viewer"><iframe id="splatFrame" title="3D Gaussian Splat viewer" allow="fullscreen; xr-spatial-tracking" loading="lazy"></iframe></div>
+  <p style="margin-top:12px"><a id="splatOpen" target="_blank" rel="noopener">Open this sample full-screen ↗</a></p>
+</div></section>
+
+<section id="meshes"><div class="wrap">
+  <span class="tag">Proof of work · 3D Meshes</span>
+  <h2>Textured meshes (GLB)</h2>
+  <p class="sub">Mesh exports from the video-to-3D pipeline. You can rotate them here or download the raw <code>.glb</code> to open in Blender or any glTF viewer.</p>
+  <div class="grid2">
+    <div class="card">
+      <model-viewer src="assets/models/Kiger_3D.glb" camera-controls auto-rotate shadow-intensity="1" loading="lazy" alt="Renault Kiger 3D mesh"></model-viewer>
+      <h3 style="margin-top:14px">Renault Kiger</h3>
+      <div class="btns" style="margin-top:10px"><a class="btn" href="assets/models/Kiger_3D.glb" download>⬇ Download GLB (9.2 MB)</a></div>
+    </div>
+    <div class="card">
+      <model-viewer src="assets/models/Spinny_aura.glb" camera-controls auto-rotate shadow-intensity="1" loading="lazy" alt="Hyundai Aura 3D mesh"></model-viewer>
+      <h3 style="margin-top:14px">Hyundai Aura</h3>
+      <div class="btns" style="margin-top:10px"><a class="btn" href="assets/models/Spinny_aura.glb" download>⬇ Download GLB (7.6 MB)</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="copilot"><div class="wrap">
+  <span class="tag">Open Source · Agentic AI</span>
+  <h2>Copilot: run your accounting from WhatsApp</h2>
+  <p class="sub">An AI agent that connects WhatsApp to accounting software such as <strong>Tally</strong>. A business owner sends a plain-language message, for example asking to record a sale or for outstanding dues, and the agent works out the intent, calls the accounting system and replies on WhatsApp. No dashboard and no training needed.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>What it does</h3>
+      <ul style="color:#cfd5e1;padding-left:18px">
+        <li>Lets users talk to their accounting software in natural language over WhatsApp</li>
+        <li>Plans and runs actions as an agent, using tool calls into Tally</li>
+        <li>Has a separate API-call server and an admin panel for operating it</li>
+      </ul>
+      <div class="pills"><span class="pill">Python</span><span class="pill">LLM agents</span><span class="pill">WhatsApp API</span><span class="pill">Tally</span></div>
+      <div class="btns">
+        <a class="btn primary" href="https://github.com/RyuksCopilot/copilot" target="_blank" rel="noopener">View code on GitHub ↗</a>
+        <a class="btn" id="demoBtn" href="DEMO_VIDEO_URL" target="_blank" rel="noopener">▶ Watch the demo</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>The rest of the system</h3>
+      <p style="color:var(--muted)">Copilot is built as small services:</p>
+      <p><a href="https://github.com/RyuksCopilot/copilot" target="_blank" rel="noopener">copilot</a>: the core agent<br>
+         <a href="https://github.com/RyuksCopilot/ai_copilot_api_call_server" target="_blank" rel="noopener">ai_copilot_api_call_server</a>: the API and tool-call server<br>
+         <a href="https://github.com/RyuksCopilot/ai_copilot_admin" target="_blank" rel="noopener">ai_copilot_admin</a>: the admin dashboard</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="tag">Experience</span>
+  <h2>Where I've shipped</h2>
+
+  <div class="job"><div class="when">Mar 2026 – Present</div><div>
+    <h3>AI Engineer I · Spyne</h3>
+    <ul>
+      <li>Built high-fidelity <strong>3D Gaussian Splatting</strong> pipelines with Beta Splatting that reconstruct automotive scenes from video at <strong>40.6 dB PSNR</strong>.</li>
+      <li>Built video-to-3D pipelines that produce photorealistic cars and keep logos, number plates, dents and surface detail.</li>
+      <li>Engineered a geometric-alignment <strong>AI text and logo restoration</strong> system that runs end to end in <strong>under 1 second</strong>.</li>
+      <li>Fine-tuned <strong>BiRefNet and PDFNet</strong> segmentation with custom losses that keep thin parts such as roof rails and antennas.</li>
+      <li>Trained <strong>FLUX LoRA</strong> adapters for 360° panoramas, with methods that hide seams and merge artifacts.</li>
+      <li>Owned end-to-end development and deployment of multiple AI pipelines serving thousands of requests daily.</li>
+    </ul>
+    <div class="pills"><span class="pill">Gaussian Splatting</span><span class="pill">PyTorch</span><span class="pill">FLUX / LoRA</span><span class="pill">Segmentation</span></div>
+  </div></div>
+
+  <div class="job"><div class="when">Aug 2025 – Mar 2026</div><div>
+    <h3>Applied AI Intern · Spyne</h3>
+    <ul>
+      <li>Designed an <strong>LLM-as-a-Judge</strong> evaluation framework for voice agents.</li>
+      <li>Integrated self-hosted <strong>Qwen 3B</strong> to cut inference cost and reliance on external APIs.</li>
+      <li>Trained Swin-based models: <strong>DaViT</strong> for classification and <strong>InSPyReNet</strong> for segmentation.</li>
+    </ul>
+  </div></div>
+
+  <div class="job"><div class="when">Feb 2025 – Jun 2025</div><div>
+    <h3>SDE Intern · LambdaTest</h3>
+    <ul>
+      <li>Deployed local LLMs with <strong>MLX</strong> that ran faster than the OpenAI API with zero API cost.</li>
+      <li>Built data collection and fine-tuning pipelines with FAISS, vector databases and MLOps.</li>
+      <li>Built a <strong>LangGraph</strong> browser agent that navigates websites from natural-language instructions.</li>
+    </ul>
+  </div></div>
+
+  <div class="job"><div class="when">Feb 2024 – Feb 2025</div><div>
+    <h3>Computer Vision Intern · CollabLens</h3>
+    <ul>
+      <li>Used zero-shot object detection to cut manual annotation time.</li>
+      <li>Built distributed video analytics for <strong>hundreds of cameras</strong> with RabbitMQ microservices and Celery.</li>
+      <li>Made the database <strong>10x faster</strong> with Redis caching, and optimized models for Raspberry Pi with ONNX and TensorRT.</li>
+    </ul>
+  </div></div>
+
+  <div class="job"><div class="when">Jun 2023 – Nov 2023</div><div>
+    <h3>AI/ML Intern · Ngspurs</h3>
+    <ul>
+      <li>Built UNet satellite-image segmentation served with Flask, and facial recognition with proctoring.</li>
+      <li>Got a <strong>6x speedup</strong> with multithreading.</li>
+    </ul>
+  </div></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <span class="tag">Projects · Research · Awards</span>
+  <h2>More work</h2>
+  <div class="grid2">
+    <div class="card"><h3>🏆 Steel Ladle Tracker</h3><p style="color:var(--muted)">Winner of <strong>Smart India Hackathon 2023</strong>, the world's largest open innovation challenge. It tracks hot-metal ladles in steel plants using background separation, homography and Google OCR.</p></div>
+    <div class="card"><h3>CCTV Crime Detection</h3><p style="color:var(--muted)">Detects and extracts crime scenes from CCTV footage with TensorFlow, and enhances faces with OpenCV and EDSR super-resolution.</p></div>
+    <div class="card"><h3>📄 Publication</h3><p style="color:var(--muted)"><em>Rigorous Experimental Analysis of Tabular Data Generated using TVAE and CTGAN</em>, a comparative study of synthetic-data generators.</p></div>
+    <div class="card"><h3>Hackathons</h3><p style="color:var(--muted)">1st place, SIH 2023 · 2nd of 50 teams, Metabyte National Hackathon · 5th of 70+ teams, Technathon 2.0</p></div>
+  </div>
+  <h3 style="margin-top:40px">Skills</h3>
+  <div class="pills">
+    <span class="pill">Python</span><span class="pill">PyTorch</span><span class="pill">TensorFlow / Keras</span><span class="pill">3D Gaussian Splatting</span><span class="pill">Diffusion / FLUX</span><span class="pill">LoRA fine-tuning</span><span class="pill">Image segmentation</span><span class="pill">YOLOv8</span><span class="pill">OpenCV</span><span class="pill">MediaPipe</span><span class="pill">LangGraph</span><span class="pill">LLM agents</span><span class="pill">MLX</span><span class="pill">ONNX / TensorRT</span><span class="pill">RabbitMQ / Celery</span><span class="pill">Redis</span><span class="pill">Flask</span>
+  </div>
+  <h3 style="margin-top:32px">Education</h3>
+  <p style="color:var(--muted)">B.Tech, Electronics &amp; Communication Engineering, Institute of Engineering and Technology, Lucknow (2025)</p>
+</div></section>
+
+<section id="contact"><div class="wrap" style="text-align:center">
+  <h2>Let's build something.</h2>
+  <p class="sub" style="margin:0 auto 10px">I'm open to AI / ML / Computer Vision engineering roles.</p>
+  <div class="btns" style="justify-content:center">
+    <a class="btn primary" href="mailto:yashrajdwivedi26@gmail.com">yashrajdwivedi26@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/yash-dwivedi-111853196/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="assets/Yash_Raj_Dwivedi_Resume.pdf" download>Résumé (PDF)</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Yash Raj Dwivedi</footer>
+
+<script>
+  const base = "https://3d.spyne.ai/?delivery_type=BG&hotspots=true&target_z=0.44&min_distance=3.3&max_distance=4.5&tier=ultra-high&camera_position=2.99,-1.93,";
+  const splats = [
+    ["Mercedes · white", "sku_id=38b5f011c40946018b4d7ac5a2b262a2&version_id=24c7eaff249f4649bf265b915d3594d3&bg_glb=nissan1_yellow_2.glb&fov=65", "1.2"],
+    ["Mercedes · deep shadow", "sku_id=38b5f011c40946018b4d7ac5a2b262a2&version_id=9d56674152d64a908d1b95a4cd75a37c&bg_glb=nissan1_yellow_2.glb&fov=65", "1.2"],
+    ["Car 2 · studio A", "sku_id=959b991a2fb745378a98aee5327fa3b1&version_id=7a237bbb52ff45e3b19bb5b782a4c237&bg_glb=spinny_8.glb&fov=45", "0.88"],
+    ["Car 2 · studio B", "sku_id=959b991a2fb745378a98aee5327fa3b1&version_id=22e2c4aaa90f4bf19a28f698016c6229&bg_glb=nissan1_yellow_2.glb&fov=45", "0.88"],
+    ["Car 2 · studio A (v2)", "sku_id=959b991a2fb745378a98aee5327fa3b1&version_id=22e2c4aaa90f4bf19a28f698016c6229&bg_glb=spinny_8.glb&fov=45", "0.88"],
+    ["Car 3 · studio B", "sku_id=238c349f798b48bfa16aa5f2dc6a6851&version_id=af0dd8586daf432aac13aec3e0573394&bg_glb=nissan1_yellow_2.glb&fov=45", "0.88"],
+    ["Car 3 · studio A", "sku_id=238c349f798b48bfa16aa5f2dc6a6851&version_id=af0dd8586daf432aac13aec3e0573394&bg_glb=spinny_8.glb&fov=45", "0.88"],
+  ];
+  const chips = document.getElementById("splatChips"), frame = document.getElementById("splatFrame"), open = document.getElementById("splatOpen");
+  splats.forEach(([label, q, z], i) => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = label;
+    b.onclick = () => {
+      chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+      frame.src = open.href = base + z + "&" + q;
+    };
+    chips.append(b);
+    if (i === 0) b.click();
+  });
+  // Hide the demo button until a real video link is filled in.
+  const demo = document.getElementById("demoBtn");
+  if (demo.getAttribute("href") === "DEMO_VIDEO_URL") demo.remove();
+</script>
+</body>
+</html>
